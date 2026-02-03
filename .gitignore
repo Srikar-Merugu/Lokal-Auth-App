@@ -1,0 +1,19 @@
+# Java Runtime (Local)
+java_runtime/
+
+# Secrets (CRITICAL)
+app/src/main/java/com/lokal/authapp/utils/Credentials.kt
+backend/config.js
+
+# Android/Gradle
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild
+.cxx
+video-cache
